@@ -1,0 +1,2 @@
+pip install ultralytics torch torchvision
+yolo download model=yolov12n.pt
